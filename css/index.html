@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #first, #second{
+            background-color: red;
+            color: white;
+        }
+
+        .center{
+            text-align: center;
+        }
+
+        .red{
+            color: red;
+        }
+
+
+        .bg{
+            background-color: beige;
+        }
+
+        /*div > p{
+            font-size: 50px;
+        }*/
+
+        .parent div ~ p{
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <section id="first">
+        <h1 class="center">this is the first Heading</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex error asperiores cumque quo optio consequuntur tenetur beatae maiores, ipsum quibusdam est officia blanditiis id iusto assumenda quaerat itaque maxime dicta!</p>
+    </section>
+
+    <section id="second">
+        <h1>this is the second Heading</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex error asperiores cumque quo optio consequuntur tenetur beatae maiores, ipsum quibusdam est officia blanditiis id iusto assumenda quaerat itaque maxime dicta!</p>
+    </section>
+    
+    <h1 class="center red bg">this will take alot of css class name</h1>
+
+    <div>
+        <p>this is the first</p>
+        <p>this is the second</p>
+        <p>this is the third</p>
+        <section>
+            <h1>This is a div inside a div</h1>
+            <p>This is different</p>
+        </section>
+    </div>
+
+    <hr>
+    <!-- next sibling combinator -->
+    <div class="parent">
+        <div>
+            a div
+        </div>
+        <p class="child1">Hello Child One</p>
+        <p class="child2">Hello Child Two</p>
+        <p class="child3">Hello child three</p>
+        
+    </div>
+    
+</body>
+</html>

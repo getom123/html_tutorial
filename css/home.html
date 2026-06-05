@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*.box{
+            background: rgb(230, 230, 230);
+            padding: 20px;
+            text-align: center;
+        }*/
+
+        .box:hover{
+            background: gray;
+            color: white;
+            font-size: 20px;
+        }
+
+        form input{
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        form input:focus{
+            background: rgb(201, 200, 200);
+            outline: 2px solid red;
+        }
+
+        a:link{
+            color: red;
+        }
+
+        a:visited{
+            color: black;
+        }
+
+        a:nth-child(even){
+            background: gray;
+        }
+
+        #link1:active{
+            background: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Put the cursor on me</h2>
+    </div>
+
+    <br>
+    <br>
+    <form action="">
+        <input type="text" placeholder="Write your name">
+    </form>
+
+    <!-- the active pseudo class -->
+    <div>
+        <a href="../" id="link1">Home page</a>
+        <br><br>
+
+        <a href="../about.html" id="link2">About</a>
+        <br><br>
+
+        <a href="../form.html" id="link3">Form</a>
+        <br><br>
+
+        <a href="../nav.html">Navigation</a>
+    </div>
+</body>
+</html>
